@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f1f2f6;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.cart {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cart-item {
+    display: flex;
+    gap: 20px;
+    background: #fafafa;
+    padding: 15px;
+    border-radius: 12px;
+    align-items: center;
+    transition: transform .2s;
+}
+
+.cart-item:hover {
+    transform: scale(1.01);
+}
+
+.cart-item img {
+    width: 100px;
+    height: 100px;
+    border-radius: 12px;
+}
+
+.details {
+    flex: 1;
+}
+
+.details h2 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.price {
+    color: #2d3436;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.qty-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.qty-controls button {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: none;
+    background: #dfe6e9;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.2s;
+}
+
+.qty-controls button:hover {
+    background: #b2bec3;
+}
+
+.quantity {
+    font-size: 18px;
+    min-width: 20px;
+    text-align: center;
+}
+
+.actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.actions .material-icons {
+    font-size: 28px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.actions .delete:hover {
+    color: red;
+}
+
+.like.liked {
+    color: #ff4757;
+}
+
+.total-section {
+    margin-top: 25px;
+    text-align: right;
+}
+
+.checkout-btn {
+    margin-top: 15px;
+    padding: 12px 18px;
+    border: none;
+    background: #0984e3;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.checkout-btn:hover {
+    background: #74b9ff;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .cart-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .actions {
+        flex-direction: row;
+        justify-content: center;
+    }
+}

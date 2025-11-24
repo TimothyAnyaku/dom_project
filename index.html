@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shopping Cart</title>
+<link rel="stylesheet" href="style.css" />
+
+<!-- Google Icons -->
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+</head>
+<body>
+
+<div class="container">
+    <h1>🛒 Your Shopping Cart</h1>
+
+    <div class="cart">
+
+        <!-- CART ITEM 1 -->
+        <div class="cart-item">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3aXJlbGVzcyUyMGhlYWRwaG9uZXN8ZW58MXx8fHwxNzYxMzE1ODk0fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" alt="">
+            
+            <div class="details">
+                <h2>Wireless Headphones</h2>
+                <p class="price">$120</p>
+
+                <div class="qty-controls">
+                    <button class="minus">-</button>
+                    <span class="quantity">1</span>
+                    <button class="plus">+</button>
+                </div>
+            </div>
+
+            <div class="actions">
+                <span class="material-icons like">favorite_border</span>
+                <span class="material-icons delete">delete</span>
+            </div>
+        </div>
+
+        <!-- CART ITEM 2 -->
+        <div class="cart-item">
+            <img src="https://images.unsplash.com/photo-1760532466984-39c3eb7f1254?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzdHlsaXNoJTIwd2F0Y2glMjBwcm9kdWN0fGVufDF8fHx8MTc2MTM5NDg5NXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" alt="">
+            
+            <div class="details">
+                <h2>Leather Watch</h2>
+                <p class="price">$85</p>
+
+                <div class="qty-controls">
+                    <button class="minus">-</button>
+                    <span class="quantity">2</span>
+                    <button class="plus">+</button>
+                </div>
+            </div>
+
+            <div class="actions">
+                <span class="material-icons like">favorite_border</span>
+                <span class="material-icons delete">delete</span>
+            </div>
+        </div>
+
+        <!-- CART ITEM 3 -->
+        <div class="cart-item">
+            <img src="https://images.unsplash.com/photo-1622560481156-01fc7e1693e6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsZWF0aGVyJTIwYmFja3BhY2t8ZW58MXx8fHwxNzYxNDAyMjcyfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" alt="">
+            
+            <div class="details">
+                <h2>Leather Backpack</h2>
+                <p class="price">$60</p>
+
+                <div class="qty-controls">
+                    <button class="minus">-</button>
+                    <span class="quantity">1</span>
+                    <button class="plus">+</button>
+                </div>
+            </div>
+
+            <div class="actions">
+                <span class="material-icons like">favorite_border</span>
+                <span class="material-icons delete">delete</span>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- TOTAL SECTION -->
+    <div class="total-section">
+        <h2>Total: $<span id="total-price">0</span></h2>
+        <button class="checkout-btn">Proceed to Checkout</button>
+    </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
